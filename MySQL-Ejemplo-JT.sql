@@ -1,19 +1,15 @@
--- Se crea la Base de Datos SENA
--- Autor: Andrés Felipe Gutiérrez Rivera
-
--- Creación de la Base de Datos
-
-CREATE DATABASE IF NOT EXISTS `SENA_JT_10`
-    DEFAULT CHARACTER SET utf8mb4
-    COLLATE utf8mb4_unicode_ci;
-
-USE SENA_JT_10;
+-- Se crea la base de datos SENA_BD
 
 -- Establecer Zona Horaria para la Base de Datos
 -- SET GLOBAL time_zone = 'America/Bogota';
 SET GLOBAL time_zone = '-05:00';
 -- SET time_zone = 'America/Bogota';
 
+CREATE DATABASE IF NOT EXISTS `SENA_JT_10`
+    DEFAULT CHARACTER SET utf8mb4
+    COLLATE utf8mb4_unicode_ci;
+
+USE SENA_JT_10;
 
 -- Se crea la tabla Ciudades
 CREATE TABLE Citys (
@@ -45,12 +41,12 @@ CREATE TABLE Persons (
     FOREIGN KEY (City) REFERENCES Citys (CityID)
 );
 
--- Se insertan datos en la tabla Ciudades
+-- Se inserta datos en la tabla Ciudades
 INSERT INTO Citys (CityName) VALUES 
 ('Bogotá'),
 ('Medellin'),
-('Barranquilla'),
 ('Cali'),
+('Barranquilla'),
 ('Pasto');
 
 -- Se insertan datos en la tabla Documentos
@@ -62,6 +58,6 @@ INSERT INTO Documents (DocumentType, DocumentDescription) VALUES
 
 -- Se insertan datos en la tabla Personas
 INSERT INTO Persons (DocumentType, DocumentNumber, LastName, FirstName, Birthdate, Address, City) VALUES 
-(1, 1020589634, 'Gutiérrez Rivera', 'Andrés Felipe', STR_TO_DATE('24/02/2002', '%d/%m/%Y'), 'Carrera 100 No 10-54', 1),
-(1, 1015789652, 'Rivera Huertas', 'Luz Ángela', STR_TO_DATE('03/01/2002', '%d/%m/%Y'), 'Calle 13 No 34-26', 1),
-(4, 4865217, 'Paez Lesmes', 'Carlos Andrés', STR_TO_DATE('09/06/2005', '%d/%m/%Y'), 'Carrera 15 No 86-12', 1);
+(1, 1028491762, 'Gutierrez Valencia', 'Jorge Esteban', STR_TO_DATE('07/11/2009', '%d/%m/%Y'), 'Calle 4 No 3-5', 5),
+(1, 1024522635, ' Cardenas Beltran', 'Jhonier Andrey', STR_TO_DATE('15/10/2009', '%d/%m/%Y'), 'Carrera 27 Sur No. 35F-56', 4),
+(1, 1012379189, 'Prada Garcia', 'Jose Daniel', STR_TO_DATE('05/08/2009' , '%d/%m/%Y'),'Diagonal 34 Este No. 89G-25 Sur', 4);

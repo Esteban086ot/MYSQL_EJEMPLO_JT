@@ -1,9 +1,9 @@
--- Consultar Zona Horaria
+-- Consulta Zona Horaria
 /*
 SELECT @@global.time_zone AS 'Zona Horaria Global', 
-  @@session.time_zone AS 'Zona Horaria de la Sesión';
+  @@SESSION.time_zone AS 'Zona Horaria de la Sesión';
 */
-
+  
 -- MySQL collate database default
 /*
 SELECT @@character_set_database AS 'Conjuntos de Caracteres', 
